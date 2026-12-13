@@ -4,7 +4,8 @@
 [![rank](https://make.fun/badge/best-maze-game-20261212-1200/lluohuabi/lumen-labyrinth/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 [![reward](https://make.fun/badge/best-maze-game-20261212-1200/lluohuabi/lumen-labyrinth/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
-A tiny maze adventure about carrying light through living darkness. One
+A tiny maze adventure about carrying a lantern through living darkness,
+where your light keeps you alive and also paints a target on you. One
 self-contained HTML file, no build step, no network requests: open
 `game/index.html` in a desktop browser and play, or serve it locally with
 `node serve.ts` and open http://localhost:8080.

@@ -1,4 +1,5 @@
-// Lumen Labyrinth entry (Node 22, standard library only): the game is this directory's game/
+// Lumen Labyrinth — a lantern-lit maze game (Node 22, standard library only): the game is
+// this directory's game/
 // folder, a single self-contained game/index.html a desktop browser loads offline with no network
 // request. This program copies game/ and screenshots/ beside this file to /output and writes
 // /output/dossier.json with the vendored make.fun library, exactly as the kit starter does.
